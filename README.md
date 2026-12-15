@@ -1,6 +1,6 @@
 # Misgina Gebretsadik Kahsay
 
-**Software engineer · MS student in Information Technology at Arizona State University**
+**Software engineer · MS student in Artificial Intelligence in Information Technology at Arizona State University**
 
 I build full-stack applications for education, retail, and financial services. At ASU, I’m studying AI with a focus on how computer vision can make everyday conversations more accessible.
 
